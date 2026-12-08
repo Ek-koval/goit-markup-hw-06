@@ -37,7 +37,7 @@
 .mobile-menu-close {
   position: absolute;
   top: 24px;
-  right: 16px;
+  right: 24px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -119,7 +119,7 @@
 
 .mobile-socials-list {
   display: flex;
-  gap: 24px;
+  gap: 40px;
 }
 
 .mobile-socials-link {

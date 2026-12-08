@@ -11,6 +11,12 @@
   };
 
   openBtn.addEventListener("click", toggleMenu);
+  // Закриваємо меню після переходу за посиланням-якорем
+  menu.querySelectorAll(".mobile-nav-link").forEach((link) =>
+    link.addEventListener("click", () => {
+      if (menu.classList.contains("is-open")) toggleMenu();
+    }),
+  );
   closeBtn.addEventListener("click", toggleMenu);
 
   // Закриваємо меню, якщо екран став ширшим за 768px
