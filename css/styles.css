@@ -56,7 +56,7 @@ img {
 
 .container {
   width: 100%;
-  padding: 0 15px;
+  padding: 0 16px;
   margin: 0 auto;
 }
 
@@ -75,6 +75,7 @@ img {
 @media screen and (min-width: 1158px) {
   .container {
     max-width: 1158px;
+    padding: 0 15px;
   }
 }
 
@@ -101,7 +102,7 @@ img {
   font-family: "Raleway", sans-serif;
   font-weight: 700;
   font-size: 18px;
-  line-height: 1.17;
+  line-height: 1.33;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: #4d5ae5;
@@ -250,7 +251,8 @@ img {
 }
 
 .hero-title {
-  margin-bottom: 72px;
+  max-width: 216px;
+  margin: 0 auto 72px;
   font-weight: 700;
   font-size: 36px;
   line-height: 1.11;
@@ -290,7 +292,12 @@ img {
       );
   }
 
+  .hero-section {
+    padding: 112px 0;
+  }
+
   .hero-title {
+    max-width: 496px;
     margin-bottom: 36px;
     font-size: 56px;
     line-height: 1.07;
@@ -305,6 +312,7 @@ img {
         url("../images/hero/people-office.jpg") 1x,
         url("../images/hero/people-office-2x.jpg") 2x
       );
+    padding: 188px 0;
   }
 
   .hero-title {
@@ -332,12 +340,13 @@ img {
   margin-bottom: 8px;
   font-weight: 700;
   font-size: 36px;
-  line-height: 1.2;
+  line-height: 1.11;
   text-align: center;
   color: #2e2f42;
 }
 
 .features-item-description {
+  max-width: 264px;
   font-weight: 500;
 }
 
@@ -354,6 +363,10 @@ img {
 
   .features-item-title {
     text-align: left;
+  }
+
+  .features-item-description {
+    max-width: none;
   }
 }
 
@@ -385,6 +398,7 @@ img {
   .features-item-title {
     font-weight: 500;
     font-size: 20px;
+    line-height: 1.2;
   }
 
   .features-item-description {
@@ -602,7 +616,6 @@ img {
   flex-direction: column;
   align-items: center;
   gap: 72px;
-  padding: 0 16px;
 }
 
 .footer-logo-text {
@@ -616,7 +629,7 @@ img {
   font-family: "Raleway", sans-serif;
   font-weight: 700;
   font-size: 18px;
-  line-height: 1.17;
+  line-height: 1.33;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: #4d5ae5;
