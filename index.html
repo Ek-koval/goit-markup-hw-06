@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="./css/main.css" />
   </head>
   <body>
-    <header class="header">
+    <header class="header" id="header">
       <div class="container header-container">
         <nav class="header-navigation">
           <a class="header-logo" href="./index.html"
@@ -67,7 +67,7 @@
       </div>
     </header>
     <main>
-      <section class="hero-section">
+      <section class="hero-section" id="hero">
         <div class="container hero-container">
           <h1 class="hero-title">Effective Solutions for Your Business</h1>
           <button type="button" class="order-service-button" data-modal-open>
@@ -77,7 +77,7 @@
       </section>
       <section class="features-section" id="features">
         <div class="container">
-          <h2 class="visually-hidden">Features</h2>
+          <h2 class="sr-only">Features</h2>
           <ul class="features-list">
             <li class="features-item">
               <div class="features-item-icon-wrapper">
@@ -577,7 +577,7 @@
         </div>
       </section>
     </main>
-    <footer class="footer">
+    <footer class="footer" id="footer">
       <div class="container footer-container">
         <div class="footer-logo-text">
           <a href="./index.html" class="footer-logo"
@@ -645,7 +645,7 @@
           <p class="footer-part">Subscribe</p>
           <form class="footer-form-field">
             <label class="footer-form-label">
-              <span class="visually-hidden">E-mail</span>
+              <span class="sr-only">E-mail</span>
               <input
                 class="footer-form-input"
                 name="email"
@@ -763,7 +763,7 @@
       </div>
     </div>
     <!-- MODAL -->
-    <div class="backdrop" data-modal>
+    <div class="backdrop" id="modal" data-modal>
       <div class="modal">
         <button
           class="modal-close-btn"
@@ -845,7 +845,7 @@
           </div>
           <div class="modal-field-wrap-checkbox">
             <input
-              class="modal-checkbox visually-hidden"
+              class="modal-checkbox sr-only"
               id="user-privacy"
               type="checkbox"
               name="user-privacy"
